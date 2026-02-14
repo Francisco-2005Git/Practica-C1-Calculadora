@@ -1,0 +1,60 @@
+/* Todo aqui decidira como se vera la pagina */
+/* Afectara al body de index */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #c695d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+/* Solo afectara a la clase container */
+.container{
+    background-color: #b383c1;
+    padding: 2rem;
+    border-radius:12px;
+    box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.1);
+    width: 300px
+}
+/* De h2 a button hover lo mismo que con body */
+h2{
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #212;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+input:focus{
+    border-color: aquamarine;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    border-radius:6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: crimson;
+}
+/* Afectara a la ID resultado */
+#resultado{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: purple;
+}

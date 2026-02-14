@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Se elige el español como idioma -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capas</title>
+    <!-- 1. Se cargan estilos -->
+    <!-- Capa de presentación/ Cargara la hoja con los estilos que cambiaran la aparencia de la pagina que vera el usuario -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 2. El navegador muestra la interfaz -->
+    <!-- Capa de presentación(lo de container)/ Todo lo que el usuario vera esta en esta clase ademas de también 
+     poder interactuar con ello -->
+    <div class="container">
+        <!-- h1 y h2 mostraran los titulos que aparecen en la parte superior de la pagina -->
+        <h1> Ejemplo basico </h1>
+        <h2> suma de dos numeros </h2>
+        <!-- 3. El usuario ingresa los numeros -->
+        <!-- En estos inputs el usuario podra ingresar los datos solicitados, en este caso estos 
+         serian solo numeros por el type que decidimos usar y tienen que ir del cero hacia arriba debido a la instrucción min=0-->
+        <input type="number" id="num1" min="0" placeholder="R1">
+        <input type="number" id="num2" min="0" placeholder="R2">
+        <!-- 4. Cuando el usuario hace clic, se ejecuta la función sumar() que está en logica.js -->
+        <!-- Con este boton podemos disparar una acción que en este caso seria sumar -->
+        <button onclick="sumar()"> Sumar</button>
+        <!-- 13. -->
+        <!-- Aqui se mostrara el resultado -->
+        <p id="resultado"></p> 
+    </div>
+    <!-- 5. Se carga el script datos -->
+    <!-- Capa de datos/ Ejecuta el script de datos.js encargado de recibir los datos y hacer la suma de los mismos -->
+    <script src="datos.js"></script>
+    <!-- 6. Se carga el script logica -->
+    <!-- Capa de lógica de negocio/ Ejecuta el script de logica.js que se encarga de la obtención de los datos-->
+    <script src="logica.js"></script>
+</body>
+</html>
